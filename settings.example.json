@@ -1,0 +1,6 @@
+{
+  "note_limit": 200,
+  "blocked_words": ["My Product"],
+  "contact_personally": ["My College"],
+  "require_current_company": true
+}

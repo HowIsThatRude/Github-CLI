@@ -1,0 +1,9 @@
+# Private: contacts, saved profiles, your settings
+people.csv
+*.tmp
+profiles/
+settings.json
+.outreach-browser/
+*.xlsx
+__pycache__/
+.venv/
